@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081425">
+  <title>Construction Safety AI</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <main class="shell">
+    <header class="hero hero-simple">
+      <div>
+        <p class="eyebrow">Construction Safety AI</p>
+        <h1>Multi-CCTV dashboard for live construction risk prediction.</h1>
+        <p class="subtitle">The dashboard now focuses on camera feeds only. Active cameras show synthetic construction footage, and unavailable cameras stay blank with a no-signal state.</p>
+      </div>
+      <div class="hero-badge">Blue theme</div>
+    </header>
+
+    <section class="restriction-panel">
+      <div class="restriction-header">
+        <p class="panel-kicker">Safety Restrictions Log</p>
+        <h2>Continuous violation log from the current camera feeds</h2>
+      </div>
+      <div id="restriction-log" class="restriction-list"></div>
+    </section>
+
+    <section class="camera-grid" id="camera-grid"></section>
+  </main>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
